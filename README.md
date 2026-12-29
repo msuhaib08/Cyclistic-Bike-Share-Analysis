@@ -59,6 +59,7 @@ These recommendations should be tested and evaluated using membership conversion
 ## Tableau Dashboard
 
 [View the Interactive Cyclistic Dashboard](https://public.tableau.com/app/profile/muhammad.suhaib3215/viz/Cyclistic_Analysis_17984552508910/CyclisticDashboard_1)
+[View Cyclistic Dashboard (PDF)](./Cyclistic%20Dashboard.pdf)
 
 ## Repository Contents
 
