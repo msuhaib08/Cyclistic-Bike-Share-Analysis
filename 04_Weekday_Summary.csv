@@ -1,0 +1,15 @@
+member_casual,weekday_number,weekday_name,total_rides,avg_ride_minutes
+casual,1,Sunday,351142,23.76
+casual,2,Monday,251669,20.33
+casual,3,Tuesday,249688,17.59
+casual,4,Wednesday,255253,17.02
+casual,5,Thursday,272239,18.03
+casual,6,Friday,343343,20.00
+casual,7,Saturday,465646,22.95
+member,1,Sunday,418302,13.51
+member,2,Monday,555734,12.04
+member,3,Tuesday,641191,11.83
+member,4,Wednesday,644765,11.77
+member,5,Thursday,628700,11.89
+member,6,Friday,585363,12.28
+member,7,Saturday,508650,13.62

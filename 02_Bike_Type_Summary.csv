@@ -1,0 +1,5 @@
+member_casual,rideable_type,total_rides
+casual,classic_bike,548662
+casual,electric_bike,1640327
+member,classic_bike,1235730
+member,electric_bike,2746995
